@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Guardian de Kalos: Batalla Toxica MPEG</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="joystick" class="virtual-joystick">
+  <div id="joystickKnob" class="joystick-knob"></div>
+</div>
+  <div id="startScreen">
+    <button id="startBtn" class="start-button">Empezar</button>
+  </div>
+    <div id="hud" class="hud-container app-reset">
+    <div class="hud-panel app-reset">
+      <div class="hud-title-row app-reset">
+        <span class="hud-character-name">🐸 Greninja</span>
+        <span id="scoreText" class="hud-score-text">Puntos: 0</span>
+      </div>
+
+      <div class="hud-sub-label">
+        <span class="hud-label-text">Pureza del Río</span>
+        <span id="riverPct" class="hud-label-value">100%</span>
+      </div>
+      <div class="progress-bar-track">
+        <div id="riverBar" class="progress-bar-fill progress-bar-fill-river"></div>
+      </div>
+
+      <div class="hud-sub-label">
+        <span class="hud-label-text">Vitalidad</span>
+        <span id="hpPct" class="hud-label-value">100%</span>
+      </div>
+      <div class="progress-bar-track progress-bar-track-hp">
+        <div id="hpBar" class="progress-bar-fill progress-bar-fill-hp"></div>
+      </div>
+
+      <div class="hud-sub-label">
+        <span class="hud-label-text">⚔️ Corte</span>
+        <span id="cutStatus" class="hud-label-value">LISTO</span>
+      </div>
+      <div class="progress-bar-track progress-bar-track-cut">
+        <div id="cutBar" class="progress-bar-fill progress-bar-fill-cut"></div>
+      </div>
+    </div>
+
+    <div class="hud-panel hud-panel-boss app-reset">
+      <div class="hud-title-row app-reset">
+        <span class="hud-boss-tag">DYNAMAX</span>
+        <span class="hud-character-name">☣️ Garbodor</span>
+      </div>
+      <div class="hud-sub-label">
+        <span class="hud-label-text">Ataque: Maxiacido</span>
+        <span id="bossPct" class="hud-label-value">100%</span>
+      </div>
+      <div class="progress-bar-track progress-bar-track-boss">
+        <div id="bossBar" class="progress-bar-fill progress-bar-fill-boss"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="controls-bar" class="controls-bar app-reset">
+    <button id="btnShuriken" class="skill-button app-reset">💧 Shuriken de Agua</button>
+    <button id="btnCut" class="skill-button app-reset">⚔️ Corte </button>
+  </div>
+
+  <div id="endBanner" class="end-overlay app-reset">
+    <h1 id="endTitle" class="end-title">¡Río Purificado!</h1>
+    <p id="endDesc" class="end-description">Greninja ha derrotado a Garbodor Dynamax.</p>
+    <button id="restartBtn" class="restart-button app-reset">Jugar de nuevo</button>
+  </div>
+
+  <canvas id="gameCanvas" class="game-canvas app-reset"></canvas>
+    <script src="./proyecto.js"></script>
+</body>
+</html>
